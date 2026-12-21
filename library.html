@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17231d">
+  <meta name="description" content="Interesting things from around the internet, collected by Kasper.">
+  <title>The library of cool shit | kasper.pet</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    .subpage { width: min(100% - 2rem, 900px); margin: 0 auto; padding: 2rem 0 3rem; }
+    .page-heading { margin-bottom: 1.5rem; }
+    .page-heading h1 { margin-bottom: .45rem; }
+    .page-heading p { max-width: 68ch; }
+    .back-link { display: inline-block; margin: 0 0 1.25rem; }
+    .library-list { display: grid; gap: 1rem; padding: 0; list-style: none; }
+    .library-item { padding: 1.1rem 1.25rem; border-radius: 1rem; background: rgba(128, 160, 135, .10); }
+    .library-item h2 { margin: 0 0 .35rem; font-size: 1.15rem; }
+    .library-item p { margin: .35rem 0 0; }
+    .library-category { margin: 2rem 0 .5rem; }
+    .empty-state { padding: 1.5rem; border: 1px dashed currentColor; border-radius: 1rem; opacity: .8; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <a class="site-title" href="index.html" aria-label="kasper.pet">kasper.pet</a>
+  </header>
+
+  <main class="page subpage">
+    <a class="back-link" href="index.html">&larr; Back home</a>
+
+    <section class="page-heading" aria-labelledby="page-title">
+      <h1 id="page-title">The library of cool shit</h1>
+      <p>A little collection of things I've found on the internet that I think are fun, interesting, or worth wasting twenty minutes of your time on.</p>
+    </section>
+
+    <section aria-labelledby="library-heading">
+      <h2 id="library-heading" class="library-category">The shelves</h2>
+      <div class="empty-state">
+        <p><strong>Nothing on the shelves just yet.</strong></p>
+        <p>When you find something worth sharing, add it as a library item. A simple link and a sentence about why you like it are plenty.</p>
+      </div>
+
+      <!--
+        LIBRARY ITEM TEMPLATE
+        Copy this <article> into .library-list and replace the URL, title, and description.
+
+        <article class="library-item">
+          <h2><a href="https://example.com" target="_blank" rel="noopener noreferrer">Name of the thing</a></h2>
+          <p>What it is, and why you think it is interesting.</p>
+        </article>
+      -->
+    </section>
+
+    <!-- Example structure for when you have several links:
+    <section aria-labelledby="category-name">
+      <h2 id="category-name" class="library-category">A category</h2>
+      <div class="library-list">
+        <article class="library-item">
+          <h2><a href="https://example.com" target="_blank" rel="noopener noreferrer">A cool website</a></h2>
+          <p>A short description of what makes it worth visiting.</p>
+        </article>
+      </div>
+    </section>
+    -->
+  </main>
+
+  <footer class="site-footer">
+    <p>It's <span id="year"></span>, baby! You can boop your snoot any way you'd like :3</p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

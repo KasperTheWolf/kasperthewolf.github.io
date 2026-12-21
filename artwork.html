@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17231d">
+  <meta name="description" content="A collection of things Kasper has made.">
+  <title>Magic from my paws | kasper.pet</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    .subpage { width: min(100% - 2rem, 1000px); margin: 0 auto; padding: 2rem 0 3rem; }
+    .page-heading { margin-bottom: 1.5rem; }
+    .page-heading h1 { margin-bottom: .45rem; }
+    .page-heading p { max-width: 68ch; }
+    .back-link { display: inline-block; margin: 0 0 1.25rem; }
+    .artwork-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 1.25rem; }
+    .artwork-card { margin: 0; overflow: hidden; border-radius: 1rem; background: rgba(128, 160, 135, .10); }
+    .artwork-card img { display: block; width: 100%; height: auto; }
+    .artwork-card figcaption { padding: .9rem 1rem 1rem; }
+    .empty-state { padding: 1.5rem; border: 1px dashed currentColor; border-radius: 1rem; opacity: .8; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <a class="site-title" href="index.html" aria-label="kasper.pet home">kasper.pet</a>
+  </header>
+
+  <main class="page subpage">
+    <a class="back-link" href="index.html">&larr; Back home</a>
+
+    <section class="page-heading" aria-labelledby="page-title">
+      <h1 id="page-title">Magic from my paws</h1>
+      <p>A little gallery of things I've made that aren't drawings of myself. Mostly paper, but who knows what else might show up.</p>
+    </section>
+
+    <section class="artwork-grid" aria-label="Artwork gallery">
+      <div class="empty-state">
+        <p><strong>The gallery is waiting for its first piece.</strong></p>
+        <p>Add an image by copying the example figure in the HTML comments below. You can use photographs, scans, or whatever best shows the finished work.</p>
+      </div>
+    </section>
+
+    <!--
+      GALLERY ITEM TEMPLATE
+      1. Put the image in your images folder, for example: ../images/artwork/paper-crane.jpg
+      2. Copy this figure into .artwork-grid.
+      3. Replace the src, alt text, title, and caption.
+
+      <figure class="artwork-card">
+        <img src="../images/artwork/your-image.jpg" alt="A clear description of the artwork">
+        <figcaption>
+          <strong>Title of the piece</strong>
+          <p>A short note about how you made it or what it is.</p>
+        </figcaption>
+      </figure>
+    -->
+  </main>
+
+  <footer class="site-footer">
+    <p>It's <span id="year"></span>, baby! You can boop your snoot any way you'd like :3</p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
