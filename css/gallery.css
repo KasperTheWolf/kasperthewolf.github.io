@@ -1,0 +1,67 @@
+h1 { 
+  text-align: center; 
+}
+
+h2 { 
+  text-align: center; 
+  padding-top: 2rem; 
+}
+
+.gallery-top-section-header {
+  margin-top: 0rem;
+  margin-bottom: 0rem;
+  padding: 0;
+}
+
+.gallery-section-header {
+  margin-top: 5rem;
+  margin-bottom: 0rem;
+  padding: 0;
+}
+
+.subpage { 
+  width: min(100% - 2rem, 1000px);
+  margin: 0 auto;
+  padding: 0rem 0 0rem;
+}
+
+.back-link { 
+  display: inline-block; 
+  margin: 1.0rem 0 1.25rem; 
+}
+
+.fursona-feature { 
+  display: grid; 
+  grid-template-columns: minmax(0, 1.0fr) minmax(230px, 1.0fr); 
+  gap: 0.05rem; 
+  align-items: center; 
+}
+
+.fursona-feature img { 
+  display: block; 
+  width: 100%; 
+  height: auto; 
+  border-radius: 1rem; 
+}
+
+.fursona-note { 
+  padding: 1.25rem; 
+  border-radius: 1rem; 
+  background: rgba(128, 160, 135, .10); 
+  text-align: center;
+  font-size: 1.3em;
+}
+
+
+figure { 
+  padding: 1.75rem; 
+  border-radius: 1rem; 
+  background: rgba(128, 160, 135, .10); 
+  width:auto;
+}
+
+@media (max-width: 780px) { 
+  .fursona-feature { 
+    grid-template-columns: 1fr; 
+  } 
+}
