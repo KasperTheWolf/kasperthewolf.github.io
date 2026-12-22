@@ -32,7 +32,8 @@ body {
 }
 
 .site-header {
-  padding: 34px 20px 25px;
+  padding-top: 25px;
+    padding-bottom: 35px;
   text-align: center;
 }
 
@@ -202,8 +203,8 @@ a:focus-visible {
 
 @media (min-width: 700px) {
   .site-header {
-    padding-top: 45px;
-    padding-bottom: 30px;
+    padding-top: 25px;
+    padding-bottom: 35px;
   }
 
   .intro-card {
